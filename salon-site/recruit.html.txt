@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>まつ毛パーマ＆眉毛の専門店hana【ハナ】</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <h1 class="logo">まつ毛パーマ＆眉毛の専門店hana【ハナ】</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">医院紹介</a></li>
+          <li><a href="#service">診療内容</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="hero">
+      <h2>やさしい矯正で、きれいな笑顔を</h2>
+      <p>〇〇矯正歯科では、安心・丁寧な診療を心がけています。</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>医院紹介</h2>
+      <p>当院は地域に根ざした矯正専門歯科です。</p>
+    </section>
+
+    <section id="service">
+      <h2>診療内容</h2>
+      <ul>
+        <li>小児矯正</li>
+        <li>成人矯正</li>
+        <li>目立たない矯正</li>
+      </ul>
+    </section>
+
+    <section id="access">
+      <h2>アクセス</h2>
+      <p>○○駅から徒歩5分。○○ビルの3階です。</p>
+    </section>
+
+    <section id="contact">
+      <h2>お問い合わせ</h2>
+      <p>お電話：00-0000-0000</p>
+      <p>メール：info@example.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 〇〇矯正歯科</p>
+  </footer>
+</body>
+</html>
